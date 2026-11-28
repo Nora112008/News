@@ -1,2 +1,35 @@
-$mainColor : #09c;
-$secondColor : #f00;
+$pink-primary: #ec4899;
+$pink-light: #f472b6;
+$purple-primary: #8b5cf6;
+$purple-light: #a78bfa;
+$white: #ffffff;
+
+$gradient-brand: linear-gradient(135deg, $pink-primary 0%, $purple-primary 100%);
+$gradient-brand-light: linear-gradient(135deg, $pink-light 0%, $purple-light 100%);
+$gradient-logo-text: linear-gradient(135deg, #f472b6 0%, #c084fc 50%, #818cf8 100%);
+$gradient-icon-bg: linear-gradient(135deg, rgba(236, 72, 153, 0.18), rgba(139, 92, 246, 0.22));
+
+$light-bg-base: #f8f9fa;
+$light-bg-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(241, 242, 246, 0.6) 100%);
+$light-surface: rgba(255, 255, 255, 0.85);
+$light-input-bg: rgba(255, 255, 255, 0.7);
+$light-text-main: #18181b;
+$light-text-muted: #64748b;
+$light-border: rgba(236, 72, 153, 0.25);
+
+$dark-bg-base: #0d0a12;
+$dark-bg-grad: linear-gradient(180deg, rgba(13, 10, 18, 0.95) 0%, rgba(26, 18, 38, 0.75) 100%);
+$dark-surface: rgba(24, 19, 32, 0.85);
+$dark-input-bg: rgba(15, 12, 22, 0.8);
+$dark-text-main: #f8fafc;
+$dark-text-muted: #94a3b8;
+$dark-border: rgba(236, 72, 153, 0.35);
+
+$border-pink-hover: rgba(236, 72, 153, 0.65);
+$border-icon-box: rgba(236, 72, 153, 0.45);
+$shadow-light-glow: 0 4px 20px rgba(236, 72, 153, 0.12), 0 2px 10px rgba(139, 92, 246, 0.08);
+$shadow-dark-glow: 0 4px 25px rgba(236, 72, 153, 0.22), 0 2px 12px rgba(139, 92, 246, 0.18);
+$shadow-card-default: 0 8px 25px rgba(236, 72, 153, 0.14), 0 4px 12px rgba(139, 92, 246, 0.1);
+$shadow-card-hover: 0 14px 35px rgba(236, 72, 153, 0.28), 0 6px 18px rgba(139, 92, 246, 0.22);
+$shadow-btn: 0 4px 15px rgba(236, 72, 153, 0.35);
+$shadow-btn-hover: 0 6px 20px rgba(236, 72, 153, 0.5);

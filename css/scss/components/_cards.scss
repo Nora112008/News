@@ -1,5 +1,132 @@
-@use "../abstracts/shares" as *;
+@use '../abstracts/shares' as *;
 
-.cards{
-    font-family: $mainFont;
+.glow-card {
+    background: var(--surface-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: $radius-lg;
+    overflow: hidden;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    max-width: 330px;
+    flex-direction: column;
+    box-shadow: $shadow-card-default;
+    transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.5s ease,
+    color 0.5s ease;
+    @include respond(350){
+        max-width: 290px;
+    }
+
+    &:hover {
+        transform: translateY(-6px);
+        border-color: $border-pink-hover;
+        box-shadow: $shadow-card-hover;
+
+        img {
+            transform: scale(1.05);
+        }
+    }
+
+    .card-img-box {
+        height: $card-img-h;
+        overflow: hidden;
+        @include respond(350){
+            height: 170px;
+        }
+        @include respond(450){
+            height: 180px;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+    }
+
+    .card-content {
+        padding: $space-lg;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+
+        .badge-pill {
+            display: inline-block;
+            width: fit-content;
+            background: var(--brand-gradient);
+            color: $white;
+            font-size: $fs-xs;
+            font-weight: $fw-bold;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            padding: 4px 10px;
+            border-radius: $radius-pill;
+            margin-bottom: $space-md;
+        }
+
+        .card-heading {
+            font-family: $mainFont;
+            font-size: $fs-lg;
+            font-weight: $fw-bold;
+            line-height: $lh-heading;
+            height: $heading-h;
+            color: var(--text-main);
+            margin-bottom: $space-sm;
+            overflow: hidden;
+            transition: color 0.5s ease;
+        }
+
+        .card-summary {
+            font-size: $fs-base;
+            line-height: $lh-summary;
+            height: $summary-h;
+            color: var(--text-muted);
+            margin-bottom: $space-lg;
+            overflow: hidden;
+            flex-grow: 1;
+            transition: color 0.5s ease;
+        }
+
+        .card-bottom {
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: $fs-sm;
+            transition: border-color 0.5s ease;
+
+            .publish-date {
+                color: var(--text-muted);
+                transition: color 0.5s ease;
+            }
+
+            .story-link {
+                font-weight: $fw-bold;
+                text-decoration: none;
+                color: $pink-primary;
+                transition: opacity 0.2s ease;
+
+                &:hover {
+                    opacity: 0.8;
+                }
+            }
+        }
+    }
+}
+
+.card-hidden {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.card-visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.9s ease, transform 0.9s ease;
 }

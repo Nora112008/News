@@ -91,8 +91,8 @@ function cardComponent(item) {
             </div>
             <div class="card-content">
                 <span class="badge-pill">${activeCategory}</span>
-                <h5 class="card-heading">${item.title || "Untitled Article"}</h5>
-                <p class="card-summary">${item.description || "Click below to read the full story from the original source."}</p>
+                <h5 class="card-heading">${item.title ? (item.title.length > 60 ? item.title.slice(0, 60) + "..." : item.title) : "Untitled Article"}</h5>
+                <p class="card-summary">${item.description ? (item.description.length > 115 ? item.description.slice(0, 115) + "..." : item.description) : "Click below to read the full story from the original source."}</p>
                 <div class="card-bottom">
                     <span class="publish-date">• ${formattedDate}</span>
                     <a href="${item.url}" target="_blank" class="story-link">Read Story <i class="fa-solid fa-angles-right"></i></a>

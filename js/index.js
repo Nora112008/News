@@ -1,14 +1,14 @@
-const savedTheme = localStorage.getItem("newsTheme") || "light";
-document.documentElement.setAttribute("data-theme", savedTheme);
-$("#themeText").text(savedTheme === "dark" ? "Light Mode" : "Dark Mode");
+if (localStorage.getItem("newsTheme") === "dark") {
+    $("html").addClass("dark-mode");
+    $("#themeText").text("Light Mode");
+}
 
-$("#themeToggle").click(function () {
-    let current = document.documentElement.getAttribute("data-theme");
-    let next = current === "dark" ? "light" : "dark";
-    
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("newsTheme", next);
-    $("#themeText").text(next === "dark" ? "Light Mode" : "Dark Mode");
+$("#themeToggle").on("click", function () {
+    $("html").toggleClass("dark-mode");
+    let isDark = $("html").hasClass("dark-mode");
+
+    localStorage.setItem("newsTheme", isDark ? "dark" : "light");
+    $("#themeText").text(isDark ? "Light Mode" : "Dark Mode");
 });
 
 
