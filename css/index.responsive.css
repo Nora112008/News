@@ -1,0 +1,27 @@
+@media (max-width: 1300px) {
+    .glow-card{
+        max-width: 340px;
+        margin: 0 auto;
+    }
+    .card-img-box{
+        height: 180px;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    .pagination-wrapper .page-link{
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}

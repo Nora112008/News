@@ -5,53 +5,75 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/all.min.css">
     <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="https://googleapis.com">
     <link rel="stylesheet" href="./css/bootstrap.css">
-    <link rel="stylesheet" href="./css/global.css">
     <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/index.responsive.css">
     <title>News</title>
 </head>
 <body>
     
 
-    <section id="Filter" class="py-5">
-        <div class="container">
+
+<header class="top-navbar sticky-top">
+    <div class="container d-flex justify-content-between align-items-center py-3">
+        <a href="#" class="brand-logo text-decoration-none d-flex align-items-center gap-2">
+            <span class="brand-icon-box">
+                <i class="fa-regular fa-newspaper brand-icon"></i>
+            </span>
+            <span class="brand-text">NEWS</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2">
+            <span class="theme-label" id="themeText">Dark Mode</span>
+            <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
+                <span class="toggle-thumb">
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                </span>
+            </button>
+        </div>
+    </div>
+</header>
+
+
+    <section id="Filter" class="pt-4 pb-2">
+    <div class="container">
+        <div class="filter-box p-3 p-md-4">
             <form>
-                <div class="row">
-                    <div class="col-lg-6">
-                        <div class="item">
-                            <div class="mb-3">
-                                <label for="Category" class="form-label">Category</label>
-                                <select class="form-control" id="Category" name="category">
-                                    <option value="business" selected>Business</option>
-                                    <option value="health">Health</option>
-                                    <option value="science">Science</option>
-                                    <option value="sports">Sports</option>
-                                    <option value="technology">Technology</option>
-                                </select>
-                            </div>
-                        </div>
+                <div class="row g-3 align-items-end">
+                    <div class="col-md-3">
+                        <label for="Category" class="form-label">Category</label>
+                        <select class="form-select custom-field" id="Category" name="category">
+                            <option value="business" selected>Business</option>
+                            <option value="health">Health</option>
+                            <option value="science">Science</option>
+                            <option value="sports">Sports</option>
+                            <option value="technology">Technology</option>
+                        </select>
                     </div>
-                    <div class="col-lg-6">
-                        <div class="item">
-                            <div class="mb-3">
-                                <label for="Search" class="form-label">Search</label>
-                                <input type="text" class="form-control" id="Search">
-                            </div>
-                        </div>
+                    <div class="col-md-7">
+                        <label for="Search" class="form-label">Search</label>
+                        <input type="text" class="form-control custom-field" id="Search" placeholder="Search articles, topics...">
+                    </div>
+                    <div class="col-md-2">
+                        <button type="submit" class="btn filter-gradient-btn w-100">
+                            <i class="fa-solid fa-sliders me-1"></i> Filter
+                        </button>
                     </div>
                 </div>
-                <button class="btn btn-success w-100 mt-1">Filter</button>
             </form>
         </div>
-    </section>
+    </div>
+</section>
 
     <section id="Data" class="py-5">
         <div class="container">
             <div class="row">
                 
             </div>
-            <nav class="mt-5">
-                <ul class="pagination justify-content-center">
+            <nav class="mt-5 pagination-wrapper">
+                <ul class="pagination">
                     
                 </ul>
             </nav>
